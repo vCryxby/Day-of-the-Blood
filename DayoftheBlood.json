@@ -1,6 +1,6 @@
 {
 	"Name": "Arcadia League",
-	"Version": 1794060114,
+	"Version": 1795250246,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Cross-Ping Balancing:\nCross-ping balance is only in effect in the following examples\n- EU vs NAW\n- SA vs NAW\n- SA vs EU",
 	"Tiers": [
@@ -305,7 +305,10 @@
 				"127",
 				"36"
 			],
-			"KillerIndvPerkBans": [],
+			"KillerIndvPerkBans": [
+				"181",
+				"317"
+			],
 			"SurvivorComboPerkBans": [],
 			"KillerComboPerkBans": []
 		}
@@ -511,7 +514,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"0"
+				"1"
 			],
 			"BalanceTiers": [
 				0,
@@ -528,10 +531,7 @@
 				"220"
 			],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [
-				"60",
-				"96"
-			],
+			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
 			"SurvivorWhitelistedComboPerks": [],
@@ -540,9 +540,7 @@
 			"AddonTiersBanned": [],
 			"IndividualAddonBans": [
 				70,
-				75,
 				76,
-				78,
 				79
 			],
 			"ItemWhitelist": [
