@@ -1,6 +1,6 @@
 {
 	"Name": "Arcadia League",
-	"Version": 1795250246,
+	"Version": 1796227729,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Cross-Ping Balancing:\nCross-ping balance is only in effect in the following examples\n- EU vs NAW\n- SA vs NAW\n- SA vs EU",
 	"Tiers": [
@@ -65,6 +65,7 @@
 				"99",
 				"100",
 				"103",
+				"325",
 				"275",
 				"105",
 				"106",
@@ -81,6 +82,7 @@
 				"119",
 				"120",
 				"122",
+				"326",
 				"126",
 				"304",
 				"128",
@@ -105,6 +107,7 @@
 				"155",
 				"163",
 				"244",
+				"321",
 				"168",
 				"169",
 				"283",
@@ -124,6 +127,7 @@
 				"265",
 				"194",
 				"256",
+				"323",
 				"195",
 				"198",
 				"161",
@@ -154,6 +158,10 @@
 				[
 					"80",
 					"36"
+				],
+				[
+					"324",
+					"43"
 				]
 			],
 			"KillerComboPerkBans": [
@@ -709,7 +717,7 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"28"
+				"8"
 			],
 			"BalanceTiers": [
 				0,
@@ -1427,7 +1435,7 @@
 			"KillerNotes": "Cross Ping Balancing: Eruption is not allowed",
 			"IsDisabled": false,
 			"Map": [
-				"41"
+				"0"
 			],
 			"BalanceTiers": [
 				0,
@@ -2039,7 +2047,7 @@
 		{
 			"Name": "The Dredge",
 			"KillerNotes": "Cross Ping Balancing: Eruption is not allowed",
-			"IsDisabled": false,
+			"IsDisabled": true,
 			"Map": [
 				"34"
 			],
@@ -3179,6 +3187,84 @@
 			},
 			"SurvivorOfferings": [],
 			"KillerOfferings": []
+		},
+		{
+			"Name": "The Terrifier",
+			"KillerNotes": "",
+			"IsDisabled": false,
+			"Map": [
+				"54"
+			],
+			"BalanceTiers": [
+				0,
+				3
+			],
+			"SurvivorBalanceTiers": [
+				0,
+				3
+			],
+			"AntiFacecampPermitted": false,
+			"KillerIndvPerkBans": [],
+			"KillerComboPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"8",
+				"65",
+				"112"
+			],
+			"SurvivorComboPerkBans": [],
+			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedComboPerks": [],
+			"KillerWhitelistedPerks": [],
+			"KillerWhitelistedComboPerks": [],
+			"AddonTiersBanned": [],
+			"IndividualAddonBans": [
+				889,
+				895,
+				894,
+				897,
+				893
+			],
+			"ItemWhitelist": [
+				0,
+				5
+			],
+			"AddonWhitelist": {
+				"Firecracker": {
+					"Addons": []
+				},
+				"Flashlight": {
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
+				},
+				"Med-Kit": {
+					"Addons": []
+				},
+				"Toolbox": {
+					"Addons": []
+				},
+				"Key": {
+					"Addons": []
+				},
+				"Map": {
+					"Addons": []
+				},
+				"Fog Vial": {
+					"Addons": []
+				}
+			},
+			"SurvivorOfferings": [
+				0,
+				1,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
 		}
 	]
 }
